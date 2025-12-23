@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn Basic JavaScript</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+  <div class="card shadow">
+    <div class="card-header bg-success text-white">
+      <h4 class="mb-0">JavaScript Basic Learning Program</h4>
+    </div>
+    <div class="card-body">
+      <div class="mb-3">
+        <label for="nameInput" class="form-label">Enter your name</label>
+        <input type="text" id="nameInput" class="form-control" placeholder="Your name">
+      </div>
+      <button class="btn btn-primary w-100 mb-3" onclick="runProgram()">Run Program</button>
+      <h5>Output:</h5>
+      <div id="output" class="p-3 bg-dark text-light rounded" style="min-height: 100px;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function runProgram() {
+    const name = document.getElementById('nameInput').value;
+    let message = "";
+
+    // Variables and string concatenation
+    let greeting = "Hello, " + name + "!";
+
+    // Conditional logic
+    if (name.toLowerCase() === "admin") {
+      message += "<p><strong>Welcome back, Admin!</strong></p>";
+    } else {
+      message += "<p>" + greeting + "</p>";
+    }
+
+    // Loop
+    message += "<p>Counting from 1 to 5:</p><ul>";
+    for (let i = 1; i <= 5; i++) {
+      message += "<li>Number " + i + "</li>";
+    }
+    message += "</ul>";
+
+    // Array example
+    let fruits = ["Apple", "Banana", "Cherry"];
+    message += "<p>Favorite Fruits:</p><ul>";
+    fruits.forEach(fruit => {
+      message += "<li>" + fruit + "</li>";
+    });
+    message += "</ul>";
+
+    // Function example
+    function double(x) {
+      return x * 2;
+    }
+
+    message += "<p>Double of 5 is: " + double(5) + "</p>";
+
+    // Output result
+    document.getElementById('output').innerHTML = message;
+  }
+</script>
+
+</body>
+</html>

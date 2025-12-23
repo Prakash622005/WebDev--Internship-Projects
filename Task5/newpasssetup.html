@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Password</title>
+    <style>
+         body{
+            background-image: url(registerbackground.jpg);
+        }
+        .box{
+        width: 600px;
+        height: 300px;
+      padding: 20px;
+      background-color: rgb(199, 184, 184);
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      margin: 50px auto;
+      align-items: center;
+      position: relative;
+      top: 150px;
+      
+      font-family:'Times New Roman', Times, serif;
+ 
+
+        }
+        .title{
+           font-size: 35px;
+           display: block;
+           text-align: center;
+           color: rgb(36, 36, 39);
+           word-spacing: 2px;
+           letter-spacing: 2px;
+           
+        }
+        .content{
+            margin-top: 30px;
+            
+        }
+        .content>span{
+            font-weight: 20px;
+            font-size: 20px;
+            
+        }
+        input{
+            width: 300px;
+            /* display: block; */
+            align-items: center;
+            padding:10px;
+            margin-left: 50px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+           
+            border-radius: 10px;
+            
+        }
+        .OTP-btn{
+             width: 200px;
+            height: 50px;
+            position: relative;
+            left: 50%;
+            top: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: rgb(255, 83, 83);
+            font-size: 20PX;
+            color: white;
+            border-radius: 20px;
+            margin-left: 10px;
+        }
+        .OTP-btn:hover{
+            background-color: rgb(36, 36, 39);
+        }
+        
+    </style>
+</head>
+<body>
+      <div class="box">
+        <span class="title">
+              Set New Password 
+        </span>
+        <div class="content">
+                   <span>Enter  New Password</span> <input type="password" name="password" id="password"  required 
+       pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=!]).{8,}" 
+       title="Password must be at least 8 characters long, include uppercase, lowercase, number, and special character." style="margin-left: 95px;">
+                    
+                </div>
+                <div class="content">
+                <span>confirm Your Password</span> <input type="password" name="password" id="password"  required 
+       pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=!]).{8,}" 
+       title="Password must be at least 8 characters long, include uppercase, lowercase, number, and special character." style="margin-left: 267px;">
+                    
+                </div>
+                <div>
+                     <a href=""><button class="OTP-btn">Send OTP</button></a>
+                </div>
+        </div>
+    
+</body>
+</html>

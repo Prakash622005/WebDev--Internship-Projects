@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register Function with AJAX</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hidden { display: none; }
+  </style>
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+  <div class="card shadow">
+    <div class="card-header bg-primary text-white">
+      <h4>Register Form (AJAX + Bootstrap)</h4>
+    </div>
+    <div class="card-body">
+      <form id="registerForm" novalidate>
+        <div class="mb-3">
+          <label for="username" class="form-label">Username</label>
+          <input type="text" class="form-control" id="username" required>
+          <div class="invalid-feedback">Username is required.</div>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email address</label>
+          <input type="email" class="form-control" id="email" required>
+          <div class="invalid-feedback">Enter a valid email.</div>
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" required minlength="6">
+          <div class="invalid-feedback">Password must be at least 6 characters.</div>
+        </div>
+        <button type="submit" class="btn btn-success w-100">Register</button>
+      </form>
+
+      <div id="successMsg" class="alert alert-success mt-3 hidden">✅ Registration successful!</div>
+      <div id="errorMsg" class="alert alert-danger mt-3 hidden">❌ Registration failed.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.getElementById('registerForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    register();
+  });
+
+  function register() {
+    const form = document.getElementById('registerForm');
+    const username = document.getElementById('username').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value;
+
+    document.getElementById('successMsg').classList.add('hidden');
+    document.getElementById('errorMsg').classList.add('hidden');
+
+    // Check form validity
+    if (!form.checkValidity()) {
+      form.classList.add('was-validated');
+      return;
+    }
+
+    // Simulate API call
+    fetch('https://jsonplaceholder.typicode.com/posts', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ username, email, password })
+    })
+      .then(res => {
+        if (!res.ok) throw new Error("Server error");
+        return res.json();
+      })
+      .then(data => {
+        document.getElementById('successMsg').classList.remove('hidden');
+        form.reset();
+        form.classList.remove('was-validated');
+      })
+      .catch(err => {
+        document.getElementById('errorMsg').classList.remove('hidden');
+      });
+  }
+</script>
+
+</body>
+</html>

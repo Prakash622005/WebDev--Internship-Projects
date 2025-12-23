@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />    
+  <title>ShopZone - Products</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .product-card img { 
+      height: 200px; 
+      object-fit: cover; 
+    }
+    .footer { 
+      background-color: #343a40; 
+      color: white; 
+      padding: 20px 0; 
+    }
+    .product-card {
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+    .product-card:hover {
+      transform: translateY(-10px);
+      transition: transform 0.2s ease-in-out;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">ShopZone</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Product Grid -->
+<div class="container py-4">
+  <h2 class="mb-4 text-center">Featured Products</h2>
+  <div class="row g-4">
+    <!-- Product Card 1 -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://picsum.photos/300/200?random=1" class="card-img-top" alt="Saree Product 1">
+        <div class="card-body text-center">
+          <h5 class="card-title">Saree One</h5>
+          <p class="card-text">$89.99</p>
+          <a href="cart.html" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 2 -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://picsum.photos/300/200?random=2" class="card-img-top" alt="Saree Product 2">
+        <div class="card-body text-center">
+          <h5 class="card-title">Saree Two</h5>
+          <p class="card-text">$109.99</p>
+          <a href="cart.html" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 3 -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://picsum.photos/300/200?random=3" class="card-img-top" alt="Saree Product 3">
+        <div class="card-body text-center">
+          <h5 class="card-title">Saree Three</h5>
+          <p class="card-text">$119.99</p>
+          <a href="cart.html" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Card 4 -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://picsum.photos/300/200?random=4" class="card-img-top" alt="Saree Product 4">
+        <div class="card-body text-center">
+          <h5 class="card-title">Saree Four</h5>
+          <p class="card-text">$129.99</p>
+          <a href="cart.html" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add More Product Cards (Repeat as needed) -->
+    <!-- Example Product Cards -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://picsum.photos/300/200?random=5" class="card-img-top" alt="Saree Product 5">
+        <div class="card-body text-center">
+          <h5 class="card-title">Saree Five</h5>
+          <p class="card-text">$139.99</p>
+          <a href="cart.html" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://picsum.photos/300/200?random=6" class="card-img-top" alt="Saree Product 6">
+        <div class="card-body text-center">
+          <h5 class="card-title">Saree Six</h5>
+          <p class="card-text">$149.99</p>
+          <a href="cart.html" class="btn btn-sm btn-primary w-100">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Repeat for other products... -->
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer text-center">
+  <div class="container">
+    <p>© 2025 ShopZone. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
